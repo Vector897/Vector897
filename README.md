@@ -15,16 +15,49 @@ I build AI agent systems that have to keep working outside a demo: several agent
 
 #### Selected projects
 
-| Project | What it does | What you can check |
-| --- | --- | --- |
-| [Globot](https://github.com/Vector897/Globot) | Multi-agent decision support for supply-chain disruptions. A human approves every recommendation before it is acted on. | Grand Prize, Gemini 3 Hackathon (#1 of 4,499 projects, 35,508 participants) · CI on every PR · MIT |
-| [Palimpsest](https://github.com/Vector897/Palimpsest) | Memory layer for agents on CockroachDB: turns raw events into long-term facts, keeps the history of changed facts, survives crashes. Any agent connects over MCP. | [Live demo](https://palimpsest-swart.vercel.app) · end-to-end tests |
-| [JarvisQwen](https://github.com/Vector897/JarvisQwen) | Long-running agent for knowledge work: routes each task to a cheap or strong model, stops at a budget cap, resumes from checkpoints, logs every action. | Tests for routing, redaction, circuit breaker, checkpoint and budget · [demo GIF](https://github.com/Vector897/JarvisQwen/blob/main/JQ.gif) |
-| [AgentsMeristem](https://github.com/Vector897/AgentsMeristem) | When data breaks, an agent follows the DataHub lineage graph upstream to the real cause, checks the data and files an incident back in DataHub. | Runnable freshness and data-quality examples · MCP client example |
-| [A2R-PaymentPolicy](https://github.com/Vector897/A2R-PaymentPolicy) | Payment protocol for agents that hire robots: credits are held in escrow and paid only after a camera check confirms the job was done. | Tests · prompt-injection defences · runs on real robot-arm hardware |
-| [ARC_2026](https://github.com/Vector897/ARC_2026) | Coordinates drones, ground robots and an aerostat after a disaster, with Gemma 4 reasoning on edge devices. | Tests · runs the model locally with LiteRT |
+<table>
+<tr>
+<td width="200"><a href="https://github.com/Vector897/Globot"><img src="https://raw.githubusercontent.com/Vector897/Globot/main/docs/assets/demo.gif" width="200" alt="Globot"></a></td>
+<td><b><a href="https://github.com/Vector897/Globot">Globot</a></b><br>Multi-agent decision support for supply-chain disruptions. A human approves every recommendation before it is acted on.<br><sub>Grand Prize, Gemini 3 Hackathon (#1 of 4,499 projects, 35,508 participants) · CI on every PR · MIT</sub></td>
+</tr>
+<tr>
+<td width="200"><a href="https://github.com/Vector897/Palimpsest"><img src="https://raw.githubusercontent.com/Vector897/Palimpsest/main/architecture.png" width="200" alt="Palimpsest"></a></td>
+<td><b><a href="https://github.com/Vector897/Palimpsest">Palimpsest</a></b><br>Memory layer for agents on CockroachDB: turns raw events into long-term facts, keeps the history of changed facts, survives crashes. Any agent connects over MCP.<br><sub><a href="https://palimpsest-swart.vercel.app">Live demo</a> · end-to-end tests</sub></td>
+</tr>
+<tr>
+<td width="200"><a href="https://github.com/Vector897/JarvisQwen"><img src="https://raw.githubusercontent.com/Vector897/JarvisQwen/main/JQ.gif" width="200" alt="JarvisQwen"></a></td>
+<td><b><a href="https://github.com/Vector897/JarvisQwen">JarvisQwen</a></b><br>Long-running agent for knowledge work: routes each task to a cheap or strong model, stops at a budget cap, resumes from checkpoints, logs every action.<br><sub>Unit tests for routing, redaction, circuit breaker, checkpoint and budget</sub></td>
+</tr>
+<tr>
+<td width="200" align="center"><a href="https://github.com/Vector897/AgentsMeristem"><img src="https://raw.githubusercontent.com/Vector897/AgentsMeristem/main/Logo.png" width="110" alt="AgentsMeristem"></a></td>
+<td><b><a href="https://github.com/Vector897/AgentsMeristem">AgentsMeristem</a></b><br>When data breaks, an agent follows the DataHub lineage graph upstream to the real cause, checks the data and files an incident back in DataHub.<br><sub>Runnable freshness and data-quality examples · MCP client example · benchmark</sub></td>
+</tr>
+<tr>
+<td width="200"><a href="https://github.com/Vector897/A2R-PaymentPolicy"><img src="https://raw.githubusercontent.com/Vector897/A2R-PaymentPolicy/main/docs/demo.gif" width="200" alt="A2R-PaymentPolicy"></a></td>
+<td><b><a href="https://github.com/Vector897/A2R-PaymentPolicy">A2R-PaymentPolicy</a></b><br>Payment protocol for agents that hire robots: credits are held in escrow and paid only after a camera check confirms the job was done.<br><sub>Tests · prompt-injection defences · camera verification tested on real photos</sub></td>
+</tr>
+<tr>
+<td width="200"><a href="https://github.com/Vector897/ARC_2026"><img src="https://raw.githubusercontent.com/Vector897/ARC_2026/main/Website_Page.png" width="200" alt="ARC_2026"></a></td>
+<td><b><a href="https://github.com/Vector897/ARC_2026">ARC_2026</a></b><br>Coordinates drones, ground robots and an aerostat after a disaster, with Gemma 4 reasoning on edge devices.<br><sub>Tests · runs the model locally with LiteRT</sub></td>
+</tr>
+</table>
 
-Also built: [Fettle](https://github.com/Vector897/Fettle) (overnight health checks and repairs for agents), [whetstone](https://github.com/Vector897/whetstone) (multi-agent legal training), [boya](https://github.com/Vector897/boya) (personal knowledge archive from Zhihu).
+#### Also built
+
+<table>
+<tr>
+<td width="200" align="center"><a href="https://github.com/Vector897/Fettle"><img src="https://raw.githubusercontent.com/Vector897/Fettle/main/web/public/brand/fettle-wordmark-light.png" width="160" alt="Fettle"></a></td>
+<td><b><a href="https://github.com/Vector897/Fettle">Fettle</a></b><br>Overnight health checks and repairs for AI agents, with a benchmark gate before any fix is kept.</td>
+</tr>
+<tr>
+<td width="200" align="center">⚖️</td>
+<td><b><a href="https://github.com/Vector897/whetstone">whetstone</a></b><br>Multi-agent training tool for junior lawyers, built in collaboration with King's College, Cambridge.</td>
+</tr>
+<tr>
+<td width="200" align="center"><a href="https://github.com/Vector897/boya"><img src="https://raw.githubusercontent.com/Vector897/boya/main/icon.png" width="64" alt="boya"></a></td>
+<td><b><a href="https://github.com/Vector897/boya">boya</a></b><br>Turns what you saved and wrote on Zhihu into a searchable personal knowledge archive.</td>
+</tr>
+</table>
 
 #### Open-source contributions
 
