@@ -11,7 +11,7 @@ I build AI agent systems that have to keep working outside a demo: several agent
 - **Multi-agent coordination**: task division, human approval gates, deadlock recovery
 - **Agent memory**: long-term memory, consolidation, conflict handling, crash-safe checkpoints
 - **Agent reliability**: cost limits, model routing, audit trails, root-cause analysis
-- **Agents in the physical world**: robots, drones, edge-device inference
+- **Agents in the physical world**: robots, drones, AR glasses, camera boards, edge-device inference
 
 #### Selected projects
 
@@ -33,12 +33,21 @@ I build AI agent systems that have to keep working outside a demo: several agent
 <td><b><a href="https://github.com/Vector897/AgentsMeristem">AgentsMeristem</a></b><br>When data breaks, an agent follows the DataHub lineage graph upstream to the real cause, checks the data and files an incident back in DataHub.<br><sub>Runnable freshness and data-quality examples · MCP client example · benchmark</sub></td>
 </tr>
 <tr>
-<td width="200"><a href="https://github.com/Vector897/A2R-PaymentPolicy"><img src="https://raw.githubusercontent.com/Vector897/A2R-PaymentPolicy/main/docs/demo.gif" width="200" alt="A2R-PaymentPolicy"></a></td>
-<td><b><a href="https://github.com/Vector897/A2R-PaymentPolicy">A2R-PaymentPolicy</a></b><br>Payment protocol for agents that hire robots: credits are held in escrow and paid only after a camera check confirms the job was done.<br><sub>Tests · prompt-injection defences · camera verification tested on real photos</sub></td>
-</tr>
-<tr>
 <td width="200"><a href="https://github.com/Vector897/ARC_2026"><img src="https://raw.githubusercontent.com/Vector897/ARC_2026/main/Website_Page.png" width="200" alt="ARC_2026"></a></td>
 <td><b><a href="https://github.com/Vector897/ARC_2026">ARC_2026</a></b><br>Coordinates drones, ground robots and an aerostat after a disaster, with Gemma 4 reasoning on edge devices.<br><sub>Tests · runs the model locally with LiteRT</sub></td>
+</tr>
+</table>
+
+#### Hardware AI projects
+
+<table>
+<tr>
+<td width="200"><a href="https://github.com/Vector897/A2R-PaymentPolicy"><img src="https://raw.githubusercontent.com/Vector897/A2R-PaymentPolicy/main/docs/demo.gif" width="200" alt="A2R-PaymentPolicy"></a></td>
+<td><b><a href="https://github.com/Vector897/A2R-PaymentPolicy">A2R-PaymentPolicy</a></b> · <i>PineaCAM camera board (OpenBMB) + robot arm</i><br>Payment protocol for agents that hire robots: credits are held in escrow and paid only after the camera, running MiniCPM-V, confirms the job was done.<br><sub>Tests in CI · prompt-injection defences · camera verification tested on real photos</sub></td>
+</tr>
+<tr>
+<td width="200"><a href="https://github.com/Vector897/Rokid"><img src="https://raw.githubusercontent.com/Vector897/Rokid/main/docs/demo.gif" width="200" alt="Rokid first-aid assistant"></a></td>
+<td><b><a href="https://github.com/Vector897/Rokid">Rokid first-aid assistant</a></b> · <i>Rokid AR glasses</i><br>Hands-free first-aid guide: answer by nodding or shaking your head, follow CPR with an on-screen metronome, get AED steps, and ask a voice assistant (Agora conversational AI) about anything the 14 scripted procedures do not cover.<br><sub>Demo recording · procedures taken from public first-aid guidelines, not yet reviewed by medical professionals</sub></td>
 </tr>
 </table>
 
