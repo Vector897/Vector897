@@ -43,7 +43,7 @@ I build AI agent systems that have to keep working outside a demo: several agent
 <table>
 <tr>
 <td width="200"><a href="https://github.com/Vector897/A2R-PaymentPolicy"><img src="https://raw.githubusercontent.com/Vector897/A2R-PaymentPolicy/main/docs/demo.gif" width="200" alt="A2R-PaymentPolicy"></a></td>
-<td><b><a href="https://github.com/Vector897/A2R-PaymentPolicy">A2R-PaymentPolicy</a></b> · <i>PineaCAM camera board (OpenBMB) + robot arm</i><br>Payment protocol for agents that hire robots: credits are held in escrow and paid only after the camera, running MiniCPM-V, confirms the job was done.<br><sub>Tests in CI · prompt-injection defences · camera verification tested on real photos</sub></td>
+<td><b><a href="https://github.com/Vector897/A2R-PaymentPolicy">A2R-PaymentPolicy</a></b> · <i>PineaCAM camera board (OpenBMB) + robot arm</i><br>Payment protocol for agents that hire robots: credits are held in escrow and paid only after the camera confirms the job was done (photos checked by MiniCPM-V through an API).<br><sub>Tests in CI · prompt-injection defences · camera verification tested on real photos · arm tested only with a simulated arm so far</sub></td>
 </tr>
 <tr>
 <td width="200"><a href="https://github.com/Vector897/Rokid"><img src="https://raw.githubusercontent.com/Vector897/Rokid/main/docs/demo.gif" width="200" alt="Rokid first-aid assistant"></a></td>
