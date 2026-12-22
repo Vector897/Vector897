@@ -45,10 +45,6 @@ I build AI agent systems that have to keep working outside a demo: several agent
 <td width="200"><a href="https://github.com/Vector897/A2R-PaymentPolicy"><img src="https://raw.githubusercontent.com/Vector897/A2R-PaymentPolicy/main/docs/demo.gif" width="200" alt="A2R-PaymentPolicy"></a></td>
 <td><b><a href="https://github.com/Vector897/A2R-PaymentPolicy">A2R-PaymentPolicy</a></b> · <i>PineaCAM camera board (OpenBMB) + robot arm</i><br>Payment protocol for agents that hire robots: credits are held in escrow and paid only after the camera confirms the job was done (photos checked by MiniCPM-V through an API).<br><sub>Tests in CI · prompt-injection defences · camera verification tested on real photos · arm tested only with a simulated arm so far</sub></td>
 </tr>
-<tr>
-<td width="200"><a href="https://github.com/Vector897/Rokid"><img src="https://raw.githubusercontent.com/Vector897/Rokid/main/docs/demo.gif" width="200" alt="Rokid first-aid assistant"></a></td>
-<td><b><a href="https://github.com/Vector897/Rokid">Rokid first-aid assistant</a></b> · <i>Rokid AR glasses</i><br>Hands-free first-aid guide: answer by nodding or shaking your head, follow CPR with an on-screen metronome, get AED steps, and ask a voice assistant (Agora conversational AI) about anything the 14 scripted procedures do not cover.<br><sub>Demo recording · procedures taken from public first-aid guidelines, not yet reviewed by medical professionals</sub></td>
-</tr>
 </table>
 
 #### Also built
@@ -61,10 +57,6 @@ I build AI agent systems that have to keep working outside a demo: several agent
 <tr>
 <td width="200" align="center">⚖️</td>
 <td><b><a href="https://github.com/Vector897/whetstone">whetstone</a></b><br>Multi-agent training tool for junior lawyers, built in collaboration with King's College, Cambridge.</td>
-</tr>
-<tr>
-<td width="200" align="center"><a href="https://github.com/Vector897/boya"><img src="https://raw.githubusercontent.com/Vector897/boya/main/icon.png" width="64" alt="boya"></a></td>
-<td><b><a href="https://github.com/Vector897/boya">boya</a></b><br>Turns what you saved and wrote on Zhihu into a searchable personal knowledge archive.</td>
 </tr>
 </table>
 
