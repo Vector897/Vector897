@@ -55,7 +55,7 @@ I build AI agent systems that have to keep working outside a demo: several agent
 <td><b><a href="https://github.com/Vector897/Fettle">Fettle</a></b><br>Overnight health checks and repairs for AI agents, with a benchmark gate before any fix is kept.</td>
 </tr>
 <tr>
-<td width="200" align="center">⚖️</td>
+<td width="200"><a href="https://github.com/Vector897/whetstone"><img src="https://raw.githubusercontent.com/Vector897/whetstone/main/docs/icon.png" width="200" alt="whetstone"></a></td>
 <td><b><a href="https://github.com/Vector897/whetstone">whetstone</a></b><br>Multi-agent training tool for junior lawyers, built in collaboration with King's College, Cambridge.</td>
 </tr>
 </table>
